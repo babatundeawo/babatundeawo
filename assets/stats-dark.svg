@@ -20,5 +20,5 @@
   <rect x="48" y="150" width="904" height="10" rx="5" fill="#16284A"/>
   <rect x="48.0" y="150" width="666.0" height="10" rx="5" fill="#F1C40F"/><rect x="717.0" y="150" width="177.8" height="10" rx="5" fill="#E34F26"/><rect x="897.8" y="150" width="33.2" height="10" rx="5" fill="#3776AB"/><rect x="933.9" y="150" width="15.1" height="10" rx="5" fill="#3178C6"/>
   <circle cx="53" cy="187" r="5" fill="#F1C40F"/><text x="66" y="192" class="leg">JavaScript · 37</text><circle cx="353" cy="187" r="5" fill="#E34F26"/><text x="366" y="192" class="leg">HTML · 10</text><circle cx="653" cy="187" r="5" fill="#3776AB"/><text x="666" y="192" class="leg">Python · 2</text><circle cx="53" cy="211" r="5" fill="#3178C6"/><text x="66" y="216" class="leg">TypeScript · 1</text>
-  <text x="48" y="262" class="foot">Public repositories across 5 accounts · refreshed 14 Dec 2026</text>
+  <text x="48" y="262" class="foot">Public repositories across 5 accounts · refreshed 21 Dec 2026</text>
 </svg>
