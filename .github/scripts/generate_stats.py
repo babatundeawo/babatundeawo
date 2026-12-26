@@ -22,6 +22,7 @@ ACCOUNTS = [
     ("orgs", "kbischool"),
     ("orgs", "termbook"),
     ("orgs", "agrictool"),
+    ("orgs", "rccgkingdomdiplomats"),
 ]
 OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "assets")
 FONT = "Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
