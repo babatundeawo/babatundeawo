@@ -12,7 +12,7 @@
   <img src="assets/tagline-light.svg" alt="Turning satellite data into solar energy insight. Teaching Physics, Mathematics, ICT, Python, Scratch and Robotics. Building STEM systems for African learners and climate resilience." width="100%" height="56">
 </picture>
 
-**[Portfolio](https://babatundeawo.github.io/)** · **[CV](https://babatundeawo.github.io/cv.html)** · **[Email](mailto:babatundeawoyemi91@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ba-awoyemi/)** · **[X](https://x.com/ba_awoyemi)** · **[Facebook](https://web.facebook.com/ba.awoyemi)** · **[Instagram](https://www.instagram.com/ba_awoyemi/)** · **[Threads](https://www.threads.net/@ba_awoyemi)**
+**[Portfolio](https://babatundeawo.github.io/)** · **[Email](mailto:babatundeawoyemi91@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ba-awoyemi/)** · **[X](https://x.com/ba_awoyemi)** · **[Facebook](https://web.facebook.com/ba.awoyemi)** · **[Instagram](https://www.instagram.com/ba_awoyemi/)** · **[Threads](https://www.threads.net/@ba_awoyemi)**
 
 Based in Nigeria · Focus on climate science and STEM education · Open to research and STEM partnerships
 
@@ -164,7 +164,7 @@ January 2022 to Present
 `Python` `Fortran` `SPSS` `Remote sensing` `Atmospheric modelling` `Climate modelling` `Wind energy statistics (Weibull)`
 
 **Web, coding and digital learning**
-`HTML5` `CSS3` `JavaScript` `Git and GitHub` `Jekyll / GitHub Pages` `Firebase` `Scratch` `WordPress` `ICT training` `AI prompt engineering` `Practical AI usage`
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Git and GitHub` `Jekyll / GitHub Pages` `Firebase` `Scratch` `WordPress` `ICT training` `AI prompt engineering` `Practical AI usage`
 
 **Robotics, program design and teaching**
 `Robotics` `micro:bit` `Curriculum design` `STEM education` `Teacher training` `Data analysis`
@@ -208,6 +208,50 @@ Open to research support, speaking engagements, STEM partnerships, school progra
 ## Projects
 
 46 projects, most important first. Search and filter them at [babatundeawo.github.io/projects.html](https://babatundeawo.github.io/projects.html).
+
+### Featured builds
+
+**[Techbase STEM Academy](https://techbaseng.github.io/)** · HTML, JavaScript, Python · [Code](https://github.com/techbaseng/techbaseng.github.io)
+
+- Company website: services, team, portfolio, blog, FAQ and careers
+- 472 free lessons across eight courses, with accounts and saved progress
+- Site-wide search, light and dark themes, offline support
+
+**[Knowledge Base International Schools](https://kbischool.github.io/)** · HTML, CSS, JavaScript, Firebase · [Code](https://github.com/kbischool/kbischool.github.io)
+
+- Admissions, academics, facilities, ICT, news and alumni pages
+- Admission and contact forms with validation, downloadable school documents
+- KBI Portal for attendance, score sheets and report cards
+
+**[Termbook](https://termbook.github.io/)** · JavaScript, Firebase, PWA · [Code](https://github.com/termbook/termbook.github.io)
+
+- Daily AM/PM attendance register with weekly and term reports
+- Score sheets, grades, positions and printable report cards
+- Separate access for school admins, teachers and parents
+
+**[RAISSAT Digital Food Systems Platform](https://agrictool.github.io/)** · React, TypeScript, Firebase · [Code](https://github.com/agrictool/agrictool.github.io)
+
+- Participant registration, pre and post assessments, certificates
+- Searchable, moderated toolkit directory
+- Administrator dashboard with impact charts and exports
+
+**[Kingdom Diplomats Church Platform](https://rccgkingdomdiplomats.github.io/)** · React, TypeScript, Tailwind, Firebase · [Code](https://github.com/rccgkingdomdiplomats/rccgkingdomdiplomats.github.io)
+
+- Public church website
+- Members and administrators portal
+- Database access rules generated from one permissions file
+
+**[RCCG Training Portal](https://babatundeawo.github.io/rccg-training-portal/)** · JavaScript, Firebase · [Code](https://github.com/babatundeawo/rccg-training-portal)
+
+- Replaces the Believers', Baptismal and Workers-in-Training manuals
+- Guided lessons, scripture in place and class tests
+- Notes, bookmarks and optional synced progress
+
+**[Global Warming Explorer](https://babatundeawo.github.io/globalwarming/)** · HTML, CSS, JavaScript · [Code](https://github.com/babatundeawo/globalwarming)
+
+- 27 pages and an eight-lesson guided course with certificate
+- Data explorer, climate simulator and carbon footprint calculator
+- Classroom check-ins, live dashboard and offline app
 
 ### Flagship platforms
 
