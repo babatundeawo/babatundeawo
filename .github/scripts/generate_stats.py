@@ -29,7 +29,7 @@ FONT = "Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, 
 
 THEMES = {
     "dark": dict(bg="#0F1E1C", border="#6FCAB8", text="#F1F4F1", muted="#9FB2AD", track="#1F3532", accent="#6FCAB8"),
-    "light": dict(bg="#F7F5F0", border="#0F6B62", text="#0C2326", muted="#55666A", track="#E5E1D7", accent="#0F6B62"),
+    "light": dict(bg="#FFFFFF", border="#0F6B62", text="#0C2326", muted="#55666A", track="#E3EAEA", accent="#0F6B62"),
 }
 LANG_COLORS = {
     "HTML": "#E34F26", "CSS": "#2965F1", "JavaScript": "#F1C40F", "Python": "#3776AB",
