@@ -50,7 +50,7 @@ His research turns satellite datasets into solar-energy and wind-energy insight 
 | | |
 | --- | --- |
 | **Identity** | Atmospheric Physicist · STEM Educator · EdTech Consultant · Climate and Renewable Energy Researcher · Coding, Robotics and ICT Trainer · AI Prompt Engineering and Practical AI Usage Advocate |
-| **Current roles** | Programs Associate, STEM for Development · Youth Teacher, RCCG Kingdom Diplomats · STEM Teacher, TESCOM Oyo State · Lead Consultant, Techbase Consultant Services · Lead Consultant, Knowledge Base International Schools |
+| **Current roles** | Programs Associate, STEM for Development · Youth Teacher, RCCG Kingdom Diplomats · STEM Teacher, Oyo State Post-Primary Schools Teaching Service Commission (TESCOM) · Lead Consultant, Techbase Consultant Services · Lead Consultant, Knowledge Base International Schools |
 | **Academic path** | B.Sc. Physics, University of Ibadan, 2014 · M.Sc. Physics (Atmospheric Physics), University of Ibadan |
 | **Research focus** | Advanced solar radiation modelling across tropical regions · Satellite-derived direct irradiance under all-sky conditions · Wind speed distribution and wind energy potential in Nigeria · Climate dynamics, remote sensing and energy-environment systems |
 | **Teaching stack** | Physics · Mathematics · Basic Science · ICT · Python · Scratch · Web development · Robotics · AI prompt engineering · Practical AI usage |
@@ -90,7 +90,7 @@ February 2026 to Present
 - Teach the Workers-in-Training, Believers' and Baptismal classes.
 - Volunteer STEM educator since March 2024, teaching Python, Scratch and web skills.
 
-**[Teaching Service Commission (TESCOM), Oyo State](https://oyostate.gov.ng/category/oyo-state-post-primary-schools-teaching-service-commission-tescom/): STEM Teacher**
+**[Oyo State Post-Primary Schools Teaching Service Commission (TESCOM)](https://oyostate.gov.ng/category/oyo-state-post-primary-schools-teaching-service-commission-tescom/): STEM Teacher**
 January 2025 to Present
 
 - Teach Physics, Mathematics, Basic Science and ICT.
