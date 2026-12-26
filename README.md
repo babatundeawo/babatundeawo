@@ -143,7 +143,7 @@ January 2022 to Present
 **AI, data and agriculture**
 
 - [Data Analysis and Visualisation](https://babatundeawo.github.io/assets/certificates/data-analysis-visualisation.webp) · AI NOW BootCamp, Incubator · July 2026
-- [Digital Agriculture and Digital Food Systems](https://babatundeawo.github.io/assets/certificates/digital-food-systems.webp) · RAISSAT, Akure · November 2026
+- [Digital Agriculture and Digital Food Systems](https://babatundeawo.github.io/assets/certificates/digital-food-systems-raissat.webp) · RAISSAT, Akure · November 2026
 
 **Web and coding**
 
@@ -165,7 +165,7 @@ January 2022 to Present
 **Leadership, service and recognition**
 
 - YALI RLC West Africa Leadership Certification · 2024/2025
-- STEM for Development: selected as Programs Associate · 2026
+- [STEM for Development: selected as Programs Associate](https://babatundeawo.github.io/assets/certificates/sfd-programs-associate.webp) · February 2026
 - [Youth Day of Service Volunteer Certificate](https://babatundeawo.github.io/assets/certificates/leap-africa.webp) · LEAP Africa · August 2021
 - [Certificate of Appreciation, Rise Conference 1.0](https://babatundeawo.github.io/assets/certificates/healing-lives.webp) · Healing Lives Initiative · July 2024
 
