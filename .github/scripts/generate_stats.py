@@ -28,8 +28,8 @@ OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "..", "assets")
 FONT = "Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
 
 THEMES = {
-    "dark": dict(bg="#0A1630", border="#2DD4BF", text="#F8FAFC", muted="#B4C2D8", track="#16284A", accent="#2DD4BF"),
-    "light": dict(bg="#F4F8FD", border="#0F766E", text="#0B1426", muted="#33445F", track="#D5E2F2", accent="#0F766E"),
+    "dark": dict(bg="#0F1E1C", border="#6FCAB8", text="#F1F4F1", muted="#9FB2AD", track="#1F3532", accent="#6FCAB8"),
+    "light": dict(bg="#F7F5F0", border="#0F6B62", text="#0C2326", muted="#55666A", track="#E5E1D7", accent="#0F6B62"),
 }
 LANG_COLORS = {
     "HTML": "#E34F26", "CSS": "#2965F1", "JavaScript": "#F1C40F", "Python": "#3776AB",

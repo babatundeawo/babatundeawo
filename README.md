@@ -50,7 +50,7 @@ His research turns satellite datasets into solar-energy and wind-energy insight 
 | | |
 | --- | --- |
 | **Identity** | Atmospheric Physicist · STEM Educator · EdTech Consultant · Climate and Renewable Energy Researcher · Coding, Robotics and ICT Trainer · AI Prompt Engineering and Practical AI Usage Advocate |
-| **Current roles** | STEM Teacher, TESCOM Oyo State · Lead Consultant, Techbase Consulting Services · Lead Consultant, Knowledge Base International Schools · Programs Associate, STEM for Development · Youth Teacher, RCCG Kingdom Diplomats |
+| **Current roles** | Programs Associate, STEM for Development · Youth Teacher, RCCG Kingdom Diplomats · STEM Teacher, TESCOM Oyo State · Lead Consultant, Techbase Consultant Services · Lead Consultant, Knowledge Base International Schools |
 | **Academic path** | B.Sc. Physics, University of Ibadan, 2014 · M.Sc. Physics (Atmospheric Physics), University of Ibadan |
 | **Research focus** | Advanced solar radiation modelling across tropical regions · Satellite-derived direct irradiance under all-sky conditions · Wind speed distribution and wind energy potential in Nigeria · Climate dynamics, remote sensing and energy-environment systems |
 | **Teaching stack** | Physics · Mathematics · Basic Science · ICT · Python · Scratch · Web development · Robotics · AI prompt engineering · Practical AI usage |
@@ -84,13 +84,19 @@ February 2026 to Present
 - Support strategic programme tasks in the Strategic Programs Unit, Office of Strategic Initiatives.
 - Collaborate across a distributed, international team.
 
+**[RCCG Kingdom Diplomats](https://rccgkingdomdiplomats.github.io/): Youth Teacher (volunteer)**
+2026 to Present
+
+- Teach the Workers-in-Training, Believers' and Baptismal classes.
+- Volunteer STEM educator since March 2024, teaching Python, Scratch and web skills.
+
 **[Teaching Service Commission (TESCOM), Oyo State](https://oyostate.gov.ng/category/oyo-state-post-primary-schools-teaching-service-commission-tescom/): STEM Teacher**
 January 2025 to Present
 
-- Teach Physics, Mathematics and Basic Science.
+- Teach Physics, Mathematics, Basic Science and ICT.
 - Turn scientific concepts into practical explanations, demonstrations and learner-centred activities.
 
-**[Techbase Consulting Services](https://techbasengr.com.ng): Lead Consultant**
+**[Techbase Consultant Services](https://techbasengr.com.ng): Lead Consultant**
 January 2022 to Present
 
 - Lead STEM education, coding, robotics and technology consultancy for schools and individuals.
@@ -103,10 +109,10 @@ January 2022 to Present
 - Lead STEM, ICT, coding and robotics learning pathways.
 - Guide school leadership, teachers and student projects.
 
-**[RCCG Kingdom Diplomats](https://rccgkingdomdiplomats.github.io/): Youth Teacher (volunteer)**
-2026 to Present
+**University of Ibadan: Research Assistant, Atmospheric Physics**
+2017 to 2018
 
-- Teach the Workers-in-Training, Believers' and Baptismal classes.
+- Estimated all-sky direct solar irradiance from MODIS satellite data at 11 sites in Nigeria.
 
 **Techbridge Consulting Limited: Head of Training and Programs**
 2017 to 2022
@@ -128,8 +134,8 @@ January 2022 to Present
 **National Youth Service Corps, Akwa Ibom State: Teacher and Fellowship President**
 2014 to 2015
 
-- Taught with a visual-aid approach and received a certificate of recognition.
-- Led a corps fellowship group.
+- Taught Physics and ICT with visual aids.
+- Served as President of the Redeemed Christian Corpers' Fellowship, Ikot Ekpene.
 
 ---
 
@@ -224,13 +230,13 @@ Open to research support, speaking engagements, STEM partnerships, school progra
 
 ### Featured builds
 
-**[Techbase STEM Academy](https://techbaseng.github.io/)** · HTML, JavaScript, Python · [Code](https://github.com/techbaseng/techbaseng.github.io)
+**[Techbase STEM Academy](https://techbasengr.com.ng/)** · HTML, JavaScript, Python · [Code](https://github.com/techbaseng/techbaseng.github.io)
 
 - Company website: services, team, portfolio, blog, FAQ and careers
 - 472 free lessons across eight courses, with accounts and saved progress
 - Site-wide search, light and dark themes, offline support
 
-**[Knowledge Base International Schools](https://kbischool.github.io/)** · HTML, CSS, JavaScript, Firebase · [Code](https://github.com/kbischool/kbischool.github.io)
+**[Knowledge Base International Schools](https://kbischools.com.ng/)** · HTML, CSS, JavaScript, Firebase · [Code](https://github.com/kbischool/kbischool.github.io)
 
 - Admissions, academics, facilities, ICT, news and alumni pages
 - Admission and contact forms with validation, downloadable school documents
@@ -242,7 +248,7 @@ Open to research support, speaking engagements, STEM partnerships, school progra
 - Score sheets, grades, positions and printable report cards
 - Separate access for school admins, teachers and parents
 
-**[RAISSAT Digital Food Systems Platform](https://agrictool.github.io/)** · React, TypeScript, Firebase · [Code](https://github.com/agrictool/agrictool.github.io)
+**[RAISSAT Digital Food Systems Platform](https://agrictool.raissat.org/)** · React, TypeScript, Firebase · [Code](https://github.com/agrictool/agrictool.github.io)
 
 - Participant registration, pre and post assessments, certificates
 - Searchable, moderated toolkit directory
@@ -270,10 +276,10 @@ Open to research support, speaking engagements, STEM partnerships, school progra
 
 | # | Project | What it does | Links |
 | --- | --- | --- | --- |
-| 1 | **Techbase STEM Academy** | The Techbase Consultant Services website plus a free academy of 472 lessons across eight courses, built from source files by a Python pipeline. | [Live](https://techbaseng.github.io/) · [Code](https://github.com/techbaseng/techbaseng.github.io) |
-| 2 | **Knowledge Base International Schools** | Website of Knowledge Base International Schools, Moniya, Ibadan: admissions, academics, ICT and news, plus the KBI Portal for attendance registers, score sheets and report cards. | [Live](https://kbischool.github.io/) · [Code](https://github.com/kbischool/kbischool.github.io) |
+| 1 | **Techbase STEM Academy** | The Techbase Consultant Services website plus a free academy of 472 lessons across eight courses, built from source files by a Python pipeline. | [Live](https://techbasengr.com.ng/) · [Code](https://github.com/techbaseng/techbaseng.github.io) |
+| 2 | **Knowledge Base International Schools** | Website of Knowledge Base International Schools, Moniya, Ibadan: admissions, academics, ICT and news, plus the KBI Portal for attendance registers, score sheets and report cards. | [Live](https://kbischools.com.ng/) · [Code](https://github.com/kbischool/kbischool.github.io) |
 | 3 | **Termbook** | Free daily AM/PM attendance registers, per-subject score sheets and term report cards for Nigerian secondary schools. Admins, teachers and parents each see only what their role allows. Installs on a phone and works offline. | [Live](https://termbook.github.io/) · [Code](https://github.com/termbook/termbook.github.io) |
-| 4 | **RAISSAT Digital Food Systems Platform** | Web platform for the RAISSAT digital food systems community project at FUTA, Akure: participant registration, pre and post assessments, certificates, a searchable toolkit directory and an administrator dashboard. | [Live](https://agrictool.github.io/) · [Code](https://github.com/agrictool/agrictool.github.io) |
+| 4 | **RAISSAT Digital Food Systems Platform** | Web platform for the RAISSAT digital food systems community project at FUTA, Akure: participant registration, pre and post assessments, certificates, a searchable toolkit directory and an administrator dashboard. | [Live](https://agrictool.raissat.org/) · [Code](https://github.com/agrictool/agrictool.github.io) |
 | 5 | **Kingdom Diplomats Church Platform** | Public church website with a members and administrators portal for RCCG Kingdom Diplomats Zonal HQ. Access rules for the database are generated from one permissions file. | [Live](https://rccgkingdomdiplomats.github.io/) · [Code](https://github.com/rccgkingdomdiplomats/rccgkingdomdiplomats.github.io) |
 | 6 | **RCCG Training Portal** | Mobile-first study portal that replaces three printed RCCG manuals (Believers', Baptismal and Workers-in-Training) with guided lessons, scripture that opens in place, class tests, notes, bookmarks and optional synced progress. | [Live](https://babatundeawo.github.io/rccg-training-portal/) · [Code](https://github.com/babatundeawo/rccg-training-portal) |
 | 7 | **Global Warming Explorer** | Interactive climate-science course with a footprint calculator, charts, quizzes, certificates and a classroom check-in dashboard. Written from a background in atmospheric physics. | [Live](https://babatundeawo.github.io/globalwarming/) · [Code](https://github.com/babatundeawo/globalwarming) |
