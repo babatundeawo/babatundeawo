@@ -135,26 +135,39 @@ January 2022 to Present
 
 ## Certifications and recognition
 
-**Leadership and impact**
+**Teaching and pedagogy**
 
-- **STEM for Development** — selected as Programs Associate.
-- **YALI RLC West Africa** — Leadership Certification, 2024/2025.
-- **LEAP Africa** — volunteer certification for SDG-focused community projects, August 2021.
-- **Healing Lives Initiative** — certificate of appreciation for supporting Rise Conference 1.0, July 2024.
+- [Digital Pedagogy & AI Programme (13 modules)](https://babatundeawo.github.io/assets/certificates/digital-pedagogy-ai.webp) · Federal Ministry of Education, UNESCO and the European Union · November 2026
+- [Collaborative Teaching Techniques (6 modules)](https://babatundeawo.github.io/assets/certificates/collaborative-teaching.webp) · UNESCO and the European Union · November 2026
 
-**Design thinking**
+**AI, data and agriculture**
 
-- **Australian Computing Academy** — Certificate of Mastery, DT Mini Challenge: Space Invaders with Blockly.
-- **Cartedo** — Design Thinking Certification: COVID-19 Response.
-- **Unilever Level-Up 2.0** — Design Thinking from a Business Perspective, January 2025.
+- [Data Analysis and Visualisation](https://babatundeawo.github.io/assets/certificates/data-analysis-visualisation.webp) · AI NOW BootCamp, Incubator · July 2026
+- [Digital Agriculture and Digital Food Systems](https://babatundeawo.github.io/assets/certificates/digital-food-systems.webp) · RAISSAT, Akure · November 2026
 
-**Web, ICT and creative technology**
+**Web and coding**
 
-- **Coursera** — Build a Full Website using WordPress, February 2021.
-- **Coursera / University of Michigan** — Introduction to HTML5, February 2021.
-- **SoloLearn** — HTML, CSS, Coding Foundations and Tech for Everyone, 2020–2024.
-- **LinkedIn Learning** — What is Graphic Design?, August 2021.
-- **Hour of Code** — Certificate of Completion.
+- [Build a Full Website using WordPress](https://babatundeawo.github.io/assets/certificates/wordpress.webp) · Coursera Project Network · February 2021
+- [Introduction to HTML5](https://babatundeawo.github.io/assets/certificates/html5-michigan.webp) · University of Michigan, Coursera · February 2021
+- [Coding Foundations](https://babatundeawo.github.io/assets/certificates/coding-foundations.webp) · SoloLearn · June 2024
+- [Tech for Everyone](https://babatundeawo.github.io/assets/certificates/tech-for-everyone.webp) · SoloLearn · June 2024
+- [HTML Fundamentals](https://babatundeawo.github.io/assets/certificates/html-fundamentals.webp) · SoloLearn · June 2020
+- [CSS Fundamentals](https://babatundeawo.github.io/assets/certificates/css-fundamentals.webp) · SoloLearn · June 2020
+- [DT Mini Challenge: Space Invaders (Blockly), Certificate of Mastery](https://babatundeawo.github.io/assets/certificates/space-invaders.webp) · Australian Computing Academy
+- [The Hour of Code](https://babatundeawo.github.io/assets/certificates/hour-of-code.webp) · Code.org
+
+**Design**
+
+- [Level-Up 2.0: Design Thinking from a Business Perspective](https://babatundeawo.github.io/assets/certificates/unilever-design-thinking.webp) · Unilever · January 2025
+- [Design Thinking: COVID-19 challenge](https://babatundeawo.github.io/assets/certificates/cartedo-design-thinking.webp) · Cartedo · June 2020
+- [What is Graphic Design?](https://babatundeawo.github.io/assets/certificates/graphic-design.webp) · LinkedIn Learning · August 2021
+
+**Leadership, service and recognition**
+
+- YALI RLC West Africa Leadership Certification · 2024/2025
+- STEM for Development: selected as Programs Associate · 2026
+- [Youth Day of Service Volunteer Certificate](https://babatundeawo.github.io/assets/certificates/leap-africa.webp) · LEAP Africa · August 2021
+- [Certificate of Appreciation, Rise Conference 1.0](https://babatundeawo.github.io/assets/certificates/healing-lives.webp) · Healing Lives Initiative · July 2024
 
 ---
 
@@ -167,7 +180,7 @@ January 2022 to Present
 `HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Git and GitHub` `Jekyll / GitHub Pages` `Firebase` `Scratch` `WordPress` `ICT training` `AI prompt engineering` `Practical AI usage`
 
 **Robotics, program design and teaching**
-`Robotics` `micro:bit` `Curriculum design` `STEM education` `Teacher training` `Data analysis`
+`Robotics` `micro:bit` `Curriculum design` `STEM education` `Teacher training` `Digital pedagogy` `Digital assessment` `Collaborative teaching` `Responsible AI in schools` `Data analysis` `Data visualisation`
 
 ---
 
