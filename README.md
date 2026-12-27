@@ -54,6 +54,7 @@ His research turns satellite datasets into solar-energy and wind-energy insight 
 | **Academic path** | B.Sc. Physics, University of Ibadan, 2014 · M.Sc. Physics (Atmospheric Physics), University of Ibadan |
 | **Research focus** | Advanced solar radiation modelling across tropical regions · Satellite-derived direct irradiance under all-sky conditions · Wind speed distribution and wind energy potential in Nigeria · Climate dynamics, remote sensing and energy-environment systems |
 | **Teaching stack** | Physics · Mathematics · Basic Science · ICT · Python · Scratch · Web development · Robotics · AI prompt engineering · Practical AI usage |
+| **Reach** | 5,000+ pupils taught · 200+ teachers trained · 9 partner schools and organisations with Techbase |
 
 ---
 
