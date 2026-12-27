@@ -86,7 +86,7 @@ February 2026 to Present
 - Collaborate across a distributed, international team.
 
 **Expand, Integrate and Strengthen Systems (EISS) Project: Trainer, Digital Pedagogy Training**
-2026
+November 2026
 
 - Trained about 70 participants in digital pedagogy.
 
