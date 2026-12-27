@@ -85,6 +85,11 @@ February 2026 to Present
 - Support strategic programme tasks in the Strategic Programs Unit, Office of Strategic Initiatives.
 - Collaborate across a distributed, international team.
 
+**Expand, Integrate and Strengthen Systems (EISS) Project: Trainer, Digital Pedagogy Training**
+2026
+
+- Trained about 70 participants in digital pedagogy.
+
 **[RCCG Kingdom Diplomats](https://rccgkingdomdiplomats.github.io/): Youth Teacher (volunteer)**
 2026 to Present
 
