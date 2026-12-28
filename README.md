@@ -94,7 +94,6 @@ November 2026
 2026 to Present
 
 - Teach the Workers-in-Training, Believers' and Baptismal classes.
-- Volunteer STEM educator since March 2024, teaching Python, Scratch and web skills.
 
 **[Oyo State Post-Primary Schools Teaching Service Commission (TESCOM)](https://oyostate.gov.ng/category/oyo-state-post-primary-schools-teaching-service-commission-tescom/): STEM Teacher**
 January 2025 to Present
