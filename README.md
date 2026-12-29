@@ -12,7 +12,7 @@
   <img src="assets/tagline-light.svg" alt="Turning satellite data into solar energy insight. Teaching Physics, Mathematics, ICT, Python, Scratch and Robotics. Building STEM systems for African learners and climate resilience." width="100%" height="56">
 </picture>
 
-**[Portfolio](https://babatundeawo.github.io/)** · **[Email](mailto:babatundeawoyemi91@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ba-awoyemi/)** · **[X](https://x.com/ba_awoyemi)** · **[Facebook](https://web.facebook.com/ba.awoyemi)** · **[Instagram](https://www.instagram.com/ba_awoyemi/)** · **[Threads](https://www.threads.net/@ba_awoyemi)**
+**[Portfolio](https://babatundeawo.github.io/)** · **[Gallery](https://babatundeawo.github.io/gallery.html)** · **[Email](mailto:babatundeawoyemi91@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/ba-awoyemi/)** · **[X](https://x.com/ba_awoyemi)** · **[Facebook](https://web.facebook.com/ba.awoyemi)** · **[Instagram](https://www.instagram.com/ba_awoyemi/)** · **[Threads](https://www.threads.net/@ba_awoyemi)**
 
 Based in Nigeria · Focus on climate science and STEM education · Open to research and STEM partnerships
 
