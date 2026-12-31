@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img" aria-labelledby="t">
-  <title id="t">GitHub activity summary: public repositories, stars, accounts and top languages</title>
+  <title id="t">GitHub activity summary: public repositories, accounts and top languages</title>
   <style>
     .num { font: 700 40px Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #F1F4F1; letter-spacing: -1px; }
     .lbl { font: 500 14px Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #9FB2AD; }
@@ -9,16 +9,14 @@
   </style>
   <rect x="0.5" y="0.5" width="999" height="275" rx="16" fill="#0F1E1C" stroke="#6FCAB8" stroke-opacity="0.35"/>
   <text x="48" y="44" class="head">GITHUB AT A GLANCE</text>
-  <text x="48" y="92" class="num">55</text>
+  <text x="48" y="92" class="num">56</text>
   <text x="48" y="118" class="lbl">Public repositories</text>
-  <text x="280" y="92" class="num">0</text>
-  <text x="280" y="118" class="lbl">Stars earned</text>
-  <text x="512" y="92" class="num">6</text>
-  <text x="512" y="118" class="lbl">Accounts</text>
-  <text x="744" y="92" class="num">4</text>
-  <text x="744" y="118" class="lbl">Languages</text>
+  <text x="358" y="92" class="num">6</text>
+  <text x="358" y="118" class="lbl">Accounts</text>
+  <text x="668" y="92" class="num">4</text>
+  <text x="668" y="118" class="lbl">Languages</text>
   <rect x="48" y="150" width="904" height="10" rx="5" fill="#1F3532"/>
   <rect x="48.0" y="150" width="661.2" height="10" rx="5" fill="#F1C40F"/><rect x="712.2" y="150" width="163.0" height="10" rx="5" fill="#E34F26"/><rect x="878.2" y="150" width="33.9" height="10" rx="5" fill="#3776AB"/><rect x="915.1" y="150" width="33.9" height="10" rx="5" fill="#3178C6"/>
   <circle cx="53" cy="187" r="5" fill="#F1C40F"/><text x="66" y="192" class="leg">JavaScript · 36</text><circle cx="353" cy="187" r="5" fill="#E34F26"/><text x="366" y="192" class="leg">HTML · 9</text><circle cx="653" cy="187" r="5" fill="#3776AB"/><text x="666" y="192" class="leg">Python · 2</text><circle cx="53" cy="211" r="5" fill="#3178C6"/><text x="66" y="216" class="leg">TypeScript · 2</text>
-  <text x="48" y="262" class="foot">Public repositories across 6 accounts · refreshed 28 Dec 2026</text>
+  <text x="48" y="262" class="foot">Public repositories across 6 accounts · refreshed 31 Dec 2026</text>
 </svg>
