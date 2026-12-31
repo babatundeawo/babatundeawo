@@ -7,8 +7,8 @@ from unittest import mock
 import generate_stats as g
 
 
-def http_error(code):
-    return urllib.error.HTTPError("https://example.invalid", code, "x", None, None)
+def http_error(code, headers=None, body=b""):
+    return urllib.error.HTTPError("https://example.invalid", code, "x", headers or {}, io.BytesIO(body))
 
 
 class StatsTests(unittest.TestCase):
@@ -25,6 +25,33 @@ class StatsTests(unittest.TestCase):
         answers = [http_error(502), io.BytesIO(b"[]")]
         with mock.patch("urllib.request.urlopen", side_effect=answers), mock.patch("time.sleep"):
             self.assertEqual(g.get_json("req"), [])
+
+    def test_retries_a_403_rate_limit(self):
+        for error in (http_error(403, {"Retry-After": "7"}),
+                      http_error(403, body=b'{"message": "You have exceeded a secondary rate limit."}')):
+            with mock.patch("urllib.request.urlopen", side_effect=[error, io.BytesIO(b"[]")]), \
+                    mock.patch("time.sleep") as slept:
+                self.assertEqual(g.get_json("req"), [])
+            self.assertIn(slept.call_args[0][0], (7, 60))
+
+    def test_waits_longer_when_a_limit_without_timing_repeats(self):
+        answers = [http_error(429), http_error(429), io.BytesIO(b"[]")]
+        with mock.patch("urllib.request.urlopen", side_effect=answers), mock.patch("time.sleep") as slept:
+            self.assertEqual(g.get_json("req"), [])
+        self.assertEqual([c[0][0] for c in slept.call_args_list], [60, 120])
+
+    def test_does_not_wait_for_a_distant_reset(self):
+        error = http_error(403, {"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "99999999999"})
+        with mock.patch("urllib.request.urlopen", side_effect=error), mock.patch("time.sleep") as slept:
+            with self.assertRaises(urllib.error.HTTPError):
+                g.get_json("req")
+        slept.assert_not_called()
+
+    def test_does_not_retry_a_permission_error(self):
+        with mock.patch("urllib.request.urlopen", side_effect=http_error(403)) as opened:
+            with self.assertRaises(urllib.error.HTTPError):
+                g.get_json("req")
+        self.assertEqual(opened.call_count, 1)
 
     def test_does_not_retry_a_client_error(self):
         with mock.patch("urllib.request.urlopen", side_effect=http_error(404)) as opened:
