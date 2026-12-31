@@ -7,9 +7,11 @@ assets/stats-light.svg and assets/stats-dark.svg. Standard library only.
 
 Run with --placeholder to write neutral cards that contain no numbers.
 """
+import http.client
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from collections import Counter
@@ -39,6 +41,21 @@ LANG_COLORS = {
 FALLBACK_COLORS = ["#60A5FA", "#2DD4BF", "#FBBF24", "#A78BFA", "#F472B6", "#34D399"]
 
 
+def get_json(req, attempts=3, pause=5):
+    """Fetch one page, retrying brief failures (network, rate limit, server error)."""
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as err:
+            if attempt == attempts or not (err.code == 429 or err.code >= 500):
+                raise
+        except (OSError, ValueError, http.client.HTTPException):
+            if attempt == attempts:
+                raise
+        time.sleep(pause * attempt)
+
+
 def fetch_repos(kind, name, token):
     """Return every public repository for one account, following pagination."""
     repos, page = [], 1
@@ -49,8 +66,7 @@ def fetch_repos(kind, name, token):
             "User-Agent": "profile-stats-generator",
             **({"Authorization": f"Bearer {token}"} if token else {}),
         })
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            batch = json.load(resp)
+        batch = get_json(req)
         repos.extend(batch)
         if len(batch) < 100:
             return repos
@@ -63,7 +79,7 @@ def summarise(repos):
     langs = Counter(r["language"] for r in own if r.get("language"))
     return {
         "repos": len(own),
-        "stars": sum(r.get("stargazers_count", 0) for r in own),
+        "language_count": len(langs),
         "languages": langs.most_common(6),
     }
 
@@ -72,13 +88,12 @@ def card(theme, data, updated):
     t = THEMES[theme]
     metrics = [
         ("Public repositories", "—" if data is None else str(data["repos"])),
-        ("Stars earned", "—" if data is None else str(data["stars"])),
         ("Accounts", str(len(ACCOUNTS))),
-        ("Languages", "—" if data is None else str(len(data["languages"]))),
+        ("Languages", "—" if data is None else str(data["language_count"])),
     ]
     parts = []
     for i, (label, value) in enumerate(metrics):
-        x = 48 + i * 232
+        x = 48 + i * 310
         parts.append(f'<text x="{x}" y="92" class="num">{escape(value)}</text>')
         parts.append(f'<text x="{x}" y="118" class="lbl">{escape(label)}</text>')
     bar, legend = [], []
@@ -99,7 +114,7 @@ def card(theme, data, updated):
     foot = ("Refreshed automatically from public repositories." if data is None
             else f"Public repositories across {len(ACCOUNTS)} accounts · refreshed {updated}")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" role="img" aria-labelledby="t">
-  <title id="t">GitHub activity summary: public repositories, stars, accounts and top languages</title>
+  <title id="t">GitHub activity summary: public repositories, accounts and top languages</title>
   <style>
     .num {{ font: 700 40px {FONT}; fill: {t["text"]}; letter-spacing: -1px; }}
     .lbl {{ font: 500 14px {FONT}; fill: {t["muted"]}; }}
@@ -127,7 +142,7 @@ def main():
         for kind, name in ACCOUNTS:
             try:
                 repos.extend(fetch_repos(kind, name, token))
-            except (urllib.error.URLError, TimeoutError) as err:
+            except (OSError, ValueError, http.client.HTTPException) as err:
                 # Keep the previous cards rather than publishing partial numbers.
                 print(f"Could not read {name}: {err}. Cards left unchanged.", file=sys.stderr)
                 return 0
