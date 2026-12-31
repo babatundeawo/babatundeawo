@@ -34,6 +34,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test the generator
+        run: python -B .github/scripts/test_generate_stats.py
+
       - name: Generate stat cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

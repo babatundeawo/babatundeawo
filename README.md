@@ -355,7 +355,7 @@ The source of this portfolio is [babatundeawo/babatundeawo.github.io](https://gi
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" alt="Summary of public repositories, stars earned, accounts and most-used languages across Babatunde's GitHub accounts" width="100%">
+    <img src="assets/stats-light.svg" alt="Summary of public repositories, accounts and most-used languages across Babatunde's GitHub accounts" width="100%">
   </picture>
 </div>
 
