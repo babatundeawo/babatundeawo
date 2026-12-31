@@ -41,19 +41,42 @@ LANG_COLORS = {
 FALLBACK_COLORS = ["#60A5FA", "#2DD4BF", "#FBBF24", "#A78BFA", "#F472B6", "#34D399"]
 
 
-def get_json(req, attempts=3, pause=5):
+def rate_limit_wait(err):
+    """Seconds to wait if GitHub refused because of a rate limit, otherwise None."""
+    if err.code not in (403, 429):
+        return None
+    headers = err.headers or {}
+    if headers.get("Retry-After"):
+        return int(headers["Retry-After"])
+    if headers.get("X-RateLimit-Remaining") == "0":
+        return max(int(headers.get("X-RateLimit-Reset", 0)) - int(time.time()), 0) + 1
+    try:
+        body = err.read().decode("utf-8", "replace")
+    except (OSError, AttributeError, KeyError):
+        body = ""
+    # GitHub asks for at least a minute when a limit gives no timing.
+    return 60 if err.code == 429 or "rate limit" in body.lower() else None
+
+
+def get_json(req, attempts=3, pause=5, max_wait=120):
     """Fetch one page, retrying brief failures (network, rate limit, server error)."""
     for attempt in range(1, attempts + 1):
+        wait = pause * attempt
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 return json.load(resp)
         except urllib.error.HTTPError as err:
-            if attempt == attempts or not (err.code == 429 or err.code >= 500):
+            limit = rate_limit_wait(err)
+            if attempt == attempts or (limit is None and err.code < 500):
                 raise
+            if limit is not None:
+                if limit > max_wait:
+                    raise
+                wait = limit
         except (OSError, ValueError, http.client.HTTPException):
             if attempt == attempts:
                 raise
-        time.sleep(pause * attempt)
+        time.sleep(wait)
 
 
 def fetch_repos(kind, name, token):
