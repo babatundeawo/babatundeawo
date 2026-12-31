@@ -34,6 +34,12 @@ class StatsTests(unittest.TestCase):
                 self.assertEqual(g.get_json("req"), [])
             self.assertIn(slept.call_args[0][0], (7, 60))
 
+    def test_waits_longer_when_a_limit_without_timing_repeats(self):
+        answers = [http_error(429), http_error(429), io.BytesIO(b"[]")]
+        with mock.patch("urllib.request.urlopen", side_effect=answers), mock.patch("time.sleep") as slept:
+            self.assertEqual(g.get_json("req"), [])
+        self.assertEqual([c[0][0] for c in slept.call_args_list], [60, 120])
+
     def test_does_not_wait_for_a_distant_reset(self):
         error = http_error(403, {"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "99999999999"})
         with mock.patch("urllib.request.urlopen", side_effect=error), mock.patch("time.sleep") as slept:

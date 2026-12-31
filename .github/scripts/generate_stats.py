@@ -41,7 +41,7 @@ LANG_COLORS = {
 FALLBACK_COLORS = ["#60A5FA", "#2DD4BF", "#FBBF24", "#A78BFA", "#F472B6", "#34D399"]
 
 
-def rate_limit_wait(err):
+def rate_limit_wait(err, attempt):
     """Seconds to wait if GitHub refused because of a rate limit, otherwise None."""
     if err.code not in (403, 429):
         return None
@@ -55,7 +55,7 @@ def rate_limit_wait(err):
     except (OSError, AttributeError, KeyError):
         body = ""
     # GitHub asks for at least a minute when a limit gives no timing.
-    return 60 if err.code == 429 or "rate limit" in body.lower() else None
+    return 60 * attempt if err.code == 429 or "rate limit" in body.lower() else None
 
 
 def get_json(req, attempts=3, pause=5, max_wait=120):
@@ -66,7 +66,7 @@ def get_json(req, attempts=3, pause=5, max_wait=120):
             with urllib.request.urlopen(req, timeout=30) as resp:
                 return json.load(resp)
         except urllib.error.HTTPError as err:
-            limit = rate_limit_wait(err)
+            limit = rate_limit_wait(err, attempt)
             if attempt == attempts or (limit is None and err.code < 500):
                 raise
             if limit is not None:
