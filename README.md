@@ -231,7 +231,7 @@ Open to research support, speaking engagements, STEM partnerships, school progra
 
 ## Projects
 
-46 projects, most important first. Search and filter them at [babatundeawo.github.io/projects.html](https://babatundeawo.github.io/projects.html).
+47 projects, most important first. Search and filter them at [babatundeawo.github.io/projects.html](https://babatundeawo.github.io/projects.html).
 
 ### Featured builds
 
@@ -293,56 +293,57 @@ Open to research support, speaking engagements, STEM partnerships, school progra
 
 | # | Project | What it does | Links |
 | --- | --- | --- | --- |
-| 8 | **ISCGS Register** | Register of students, staff and records for Ilado-Sagbo Community Grammar School: student roll, staff directory, attendance and assessment coverage, school profile and inventory. Only staff approved by an administrator can sign in. | [Live](https://babatundeawo.github.io/ilado-school-dashboard/) · [Code](https://github.com/babatundeawo/ilado-school-dashboard) |
-| 9 | **Playbase** | One home for five free browser games: Naija Monopoly, QuizMaster, Millionaire Mindset, Kingdom Quiz and Bible Family Feud. Pick from a carousel, play with no account, and use the Home button inside any game to switch. Light and dark themes, and new games are added with one small file. | [Live](https://babatundeawo.github.io/playbase/) · [Code](https://github.com/babatundeawo/playbase) |
-| 10 | **Pulse Social Media Dashboard** | Brings followers, engagement and reach from several social accounts into one place, with charts, goals and exportable reports. | [Live](https://babatundeawo.github.io/social-media-dashboard/) · [Code](https://github.com/babatundeawo/social-media-dashboard) |
-| 11 | **Attendance Register** | Daily AM/PM attendance register for teachers, with weekly and term reports, student records, a holiday calendar and CSV export. Shared through Firebase and usable offline. | [Live](https://babatundeawo.github.io/attendance/) · [Code](https://github.com/babatundeawo/attendance) |
-| 12 | **Daily Greetings** | Writes warm, prayerful WhatsApp greetings that fit the day and time, different for every contact. Review one, tap once, and WhatsApp opens ready to send. Keeps track of who you have greeted. | [Live](https://babatundeawo.github.io/wa-greetings/) · [Code](https://github.com/babatundeawo/wa-greetings) |
-| 13 | **Family Roots** | A private family tree with a story for each person, a timeline, search, and invite links that give relatives an editor or viewer role. Prints as an outline and backs up to a file. | [Live](https://family-roots-3c16d.web.app/) · [Code](https://github.com/babatundeawo/family-roots) |
-| 14 | **PromptOS** | Over 200 working AI prompts for image generation, careers, social media, presentations and business. Fill in the blanks, copy, and go. Searchable, editable, and works offline. | [Live](https://babatundeawo.github.io/ai-prompt-library/) · [Code](https://github.com/babatundeawo/ai-prompt-library) |
-| 15 | **Deep Calls** | Long-form Christian apologetics essays for people who ask hard questions, built from Markdown by a custom Python static-site generator. | [Live](https://babatundeawo.github.io/deep-calls/) · [Code](https://github.com/babatundeawo/deep-calls) |
-| 16 | **Educator AI Toolkit** | Guide for Nigerian teachers to set up one Claude Project that writes weekly lesson notes and exams with marking guides, plus 117 Scheme of Work files for JSS1 to SS3. | [Live](https://babatundeawo.github.io/educator-ai-toolkit/) · [Code](https://github.com/babatundeawo/educator-ai-toolkit) |
-| 17 | **Akinyele Spelling Challenge** | Official site for the 2026 Akinyele Spelling Challenge in Ibadan: results, format, a large word bank, a practice trainer with a Spelling Bee game, and an event gallery. | [Live](https://babatundeawo.github.io/akinyele-spelling-challenge/) · [Code](https://github.com/babatundeawo/akinyele-spelling-challenge) |
-| 18 | **Deploybase** | A directory of configured Claude Projects, each with its working page and the exact instructions behind it. | [Live](https://babatundeawo.github.io/deploybase/) · [Code](https://github.com/babatundeawo/deploybase) |
-| 19 | **Afterglow Video Sharing** | Installable video sharing app with accounts and uploads, and a preview mode that keeps everything on the device. | [Live](https://babatundeawo.github.io/video-streaming-platform/) · [Code](https://github.com/babatundeawo/video-streaming-platform) |
-| 20 | **Food Ordering** | Restaurant ordering app: menu, cart, live order tracking and an admin dashboard for menu, orders and coupons. | [Live](https://babatundeawo.github.io/food-ordering/) · [Code](https://github.com/babatundeawo/food-ordering) |
-| 21 | **Inkwell Blog** | Blogging platform with accounts, a rich editor, categories, search, likes and comments. | [Code](https://github.com/babatundeawo/blog-website) |
-| 22 | **Event Management** | Create events, register in one tap and carry your ticket as a QR code. | [Live](https://babatundeawo.github.io/event-management/) · [Code](https://github.com/babatundeawo/event-management) |
-| 23 | **Real-time Chat** | Full-stack chat with sign-in and saved message history over WebSockets. | [Code](https://github.com/babatundeawo/realtime-chat-app) |
+| 8 | **Techbase STEM Programme Portal** | Private, invite-only portal for Techbase's STEM programme: schools and campuses, role-based staff access and an administrator activity log. | [Live](https://portal.techbasengr.com.ng/) · [Code](https://github.com/techbaseng/techbase-portal) |
+| 9 | **ISCGS Register** | Register of students, staff and records for Ilado-Sagbo Community Grammar School: student roll, staff directory, attendance and assessment coverage, school profile and inventory. Only staff approved by an administrator can sign in. | [Live](https://babatundeawo.github.io/ilado-school-dashboard/) · [Code](https://github.com/babatundeawo/ilado-school-dashboard) |
+| 10 | **Playbase** | One home for five free browser games: Naija Monopoly, QuizMaster, Millionaire Mindset, Kingdom Quiz and Bible Family Feud. Pick from a carousel, play with no account, and use the Home button inside any game to switch. Light and dark themes, and new games are added with one small file. | [Live](https://babatundeawo.github.io/playbase/) · [Code](https://github.com/babatundeawo/playbase) |
+| 11 | **Pulse Social Media Dashboard** | Brings followers, engagement and reach from several social accounts into one place, with charts, goals and exportable reports. | [Live](https://babatundeawo.github.io/social-media-dashboard/) · [Code](https://github.com/babatundeawo/social-media-dashboard) |
+| 12 | **Attendance Register** | Daily AM/PM attendance register for teachers, with weekly and term reports, student records, a holiday calendar and CSV export. Shared through Firebase and usable offline. | [Live](https://babatundeawo.github.io/attendance/) · [Code](https://github.com/babatundeawo/attendance) |
+| 13 | **Daily Greetings** | Writes warm, prayerful WhatsApp greetings that fit the day and time, different for every contact. Review one, tap once, and WhatsApp opens ready to send. Keeps track of who you have greeted. | [Live](https://babatundeawo.github.io/wa-greetings/) · [Code](https://github.com/babatundeawo/wa-greetings) |
+| 14 | **Family Roots** | A private family tree with a story for each person, a timeline, search, and invite links that give relatives an editor or viewer role. Prints as an outline and backs up to a file. | [Live](https://family-roots-3c16d.web.app/) · [Code](https://github.com/babatundeawo/family-roots) |
+| 15 | **PromptOS** | Over 200 working AI prompts for image generation, careers, social media, presentations and business. Fill in the blanks, copy, and go. Searchable, editable, and works offline. | [Live](https://babatundeawo.github.io/ai-prompt-library/) · [Code](https://github.com/babatundeawo/ai-prompt-library) |
+| 16 | **Deep Calls** | Long-form Christian apologetics essays for people who ask hard questions, built from Markdown by a custom Python static-site generator. | [Live](https://babatundeawo.github.io/deep-calls/) · [Code](https://github.com/babatundeawo/deep-calls) |
+| 17 | **Educator AI Toolkit** | Guide for Nigerian teachers to set up one Claude Project that writes weekly lesson notes and exams with marking guides, plus 117 Scheme of Work files for JSS1 to SS3. | [Live](https://babatundeawo.github.io/educator-ai-toolkit/) · [Code](https://github.com/babatundeawo/educator-ai-toolkit) |
+| 18 | **Akinyele Spelling Challenge** | Official site for the 2026 Akinyele Spelling Challenge in Ibadan: results, format, a large word bank, a practice trainer with a Spelling Bee game, and an event gallery. | [Live](https://babatundeawo.github.io/akinyele-spelling-challenge/) · [Code](https://github.com/babatundeawo/akinyele-spelling-challenge) |
+| 19 | **Deploybase** | A directory of configured Claude Projects, each with its working page and the exact instructions behind it. | [Live](https://babatundeawo.github.io/deploybase/) · [Code](https://github.com/babatundeawo/deploybase) |
+| 20 | **Afterglow Video Sharing** | Installable video sharing app with accounts and uploads, and a preview mode that keeps everything on the device. | [Live](https://babatundeawo.github.io/video-streaming-platform/) · [Code](https://github.com/babatundeawo/video-streaming-platform) |
+| 21 | **Food Ordering** | Restaurant ordering app: menu, cart, live order tracking and an admin dashboard for menu, orders and coupons. | [Live](https://babatundeawo.github.io/food-ordering/) · [Code](https://github.com/babatundeawo/food-ordering) |
+| 22 | **Inkwell Blog** | Blogging platform with accounts, a rich editor, categories, search, likes and comments. | [Code](https://github.com/babatundeawo/blog-website) |
+| 23 | **Event Management** | Create events, register in one tap and carry your ticket as a QR code. | [Live](https://babatundeawo.github.io/event-management/) · [Code](https://github.com/babatundeawo/event-management) |
+| 24 | **Real-time Chat** | Full-stack chat with sign-in and saved message history over WebSockets. | [Code](https://github.com/babatundeawo/realtime-chat-app) |
 
 ### Guides, sites and tools
 
 | # | Project | What it does | Links |
 | --- | --- | --- | --- |
-| 24 | **Personal AI Career Engine** | Free four-phase guide to building a personal AI career engine with NotebookLM and a Claude Project, then generating CVs, cover letters and bios from your real history. | [Live](https://babatundeawo.github.io/career-engine-guide/) · [Code](https://github.com/babatundeawo/career-engine-guide) |
-| 25 | **AI Studio to Android Guide** | Multi-page guide from Google AI Studio to GitHub to Vercel to an installable Android app, with troubleshooting, a glossary and a free-tier reference table. | [Live](https://babatundeawo.github.io/ai-studio-android-guide/) · [Code](https://github.com/babatundeawo/ai-studio-android-guide) |
-| 26 | **Timekeeper** | Clock, countdown, stopwatch, focus timer and alarms in one quiet interface. Runs in the browser, stores nothing on a server, and works offline once installed. | [Live](https://babatundeawo.github.io/timekeeper/) · [Code](https://github.com/babatundeawo/timekeeper) |
-| 27 | **Personal Projects** | A build log of small web and Python projects, with a searchable front page that links to each one. | [Live](https://babatundeawo.github.io/personal-projects/) · [Code](https://github.com/babatundeawo/personal-projects) |
+| 25 | **Personal AI Career Engine** | Free four-phase guide to building a personal AI career engine with NotebookLM and a Claude Project, then generating CVs, cover letters and bios from your real history. | [Live](https://babatundeawo.github.io/career-engine-guide/) · [Code](https://github.com/babatundeawo/career-engine-guide) |
+| 26 | **AI Studio to Android Guide** | Multi-page guide from Google AI Studio to GitHub to Vercel to an installable Android app, with troubleshooting, a glossary and a free-tier reference table. | [Live](https://babatundeawo.github.io/ai-studio-android-guide/) · [Code](https://github.com/babatundeawo/ai-studio-android-guide) |
+| 27 | **Timekeeper** | Clock, countdown, stopwatch, focus timer and alarms in one quiet interface. Runs in the browser, stores nothing on a server, and works offline once installed. | [Live](https://babatundeawo.github.io/timekeeper/) · [Code](https://github.com/babatundeawo/timekeeper) |
+| 28 | **Personal Projects** | A build log of small web and Python projects, with a searchable front page that links to each one. | [Live](https://babatundeawo.github.io/personal-projects/) · [Code](https://github.com/babatundeawo/personal-projects) |
 
 <details>
 <summary><strong>Everyday web apps (19)</strong></summary>
 
 | # | Project | What it does | Links |
 | --- | --- | --- | --- |
-| 28 | **Expense Tracker** | Income and expenses with monthly reports, charts, search and CSV export. Data stays in the browser. | [Live](https://babatundeawo.github.io/expense-tracker/) · [Code](https://github.com/babatundeawo/expense-tracker) |
-| 29 | **Notes** | Private offline notes with pinning, archive, trash and search. | [Code](https://github.com/babatundeawo/notes-app) |
-| 30 | **Image Gallery** | Private photo gallery stored only on your device. | [Live](https://babatundeawo.github.io/image-gallery/) · [Code](https://github.com/babatundeawo/image-gallery) |
-| 31 | **Music Player** | Installable player with shuffle, repeat and lock-screen controls. | [Live](https://babatundeawo.github.io/music-player/) · [Code](https://github.com/babatundeawo/music-player) |
-| 32 | **Store Front** | Product search, filters, wishlist and cart that work offline. | [Code](https://github.com/babatundeawo/ecommerce-store) |
-| 33 | **Product Filter** | Filter by category and price range, search and sort. | [Live](https://babatundeawo.github.io/product-filter/) · [Code](https://github.com/babatundeawo/product-filter) |
-| 34 | **Movie Search** | Posters, ratings, cast and plot for any movie or series. | [Live](https://babatundeawo.github.io/movie-search-app/) · [Code](https://github.com/babatundeawo/movie-search-app) |
-| 35 | **Harmattan Weather** | Current weather and 5-day forecast, with a page colour that follows the sky. | [Live](https://babatundeawo.github.io/weather/) · [Code](https://github.com/babatundeawo/weather) |
-| 36 | **Weather App** | City search with live conditions and a 5-day forecast. | [Live](https://babatundeawo.github.io/weather-app/) · [Code](https://github.com/babatundeawo/weather-app) |
-| 37 | **Doable To-do** | Calm, private task list that works offline. | [Live](https://babatundeawo.github.io/todo-app/) · [Code](https://github.com/babatundeawo/todo-app) |
-| 38 | **Task Manager** | Plain HTML, CSS and JavaScript to-do list with editing. | [Code](https://github.com/babatundeawo/todo-list) |
-| 39 | **Number Guessing Game** | Each guess squeezes the range until you find the number. | [Live](https://babatundeawo.github.io/number-guessing-game/) · [Code](https://github.com/babatundeawo/number-guessing-game) |
-| 40 | **Memory Card Game** | Flip and match pairs, and beat your best score. | [Live](https://babatundeawo.github.io/memory-card-game/) · [Code](https://github.com/babatundeawo/memory-card-game) |
-| 41 | **Typing Speed Test** | Live words per minute and accuracy over four time limits. | [Live](https://babatundeawo.github.io/typing-speed-test/) · [Code](https://github.com/babatundeawo/typing-speed-test) |
-| 42 | **Quotes Generator** | Well-sourced quotes with copy and share. | [Code](https://github.com/babatundeawo/quotes-generator) |
-| 43 | **Digital Clock** | Seven-segment clock for any time zone. | [Live](https://babatundeawo.github.io/digital-clock/) · [Code](https://github.com/babatundeawo/digital-clock) |
-| 44 | **Calculator** | Quick sums with a paper-tape history and keyboard support. | [Live](https://babatundeawo.github.io/simple-calculator/) · [Code](https://github.com/babatundeawo/simple-calculator) |
-| 45 | **Age Calculator** | Exact age in years, months and days, computed on your device. | [Live](https://babatundeawo.github.io/age-calculator/) · [Code](https://github.com/babatundeawo/age-calculator) |
-| 46 | **Form Validator** | Plain-language validation with a password strength meter. | [Live](https://babatundeawo.github.io/form-validator/) · [Code](https://github.com/babatundeawo/form-validator) |
+| 29 | **Expense Tracker** | Income and expenses with monthly reports, charts, search and CSV export. Data stays in the browser. | [Live](https://babatundeawo.github.io/expense-tracker/) · [Code](https://github.com/babatundeawo/expense-tracker) |
+| 30 | **Notes** | Private offline notes with pinning, archive, trash and search. | [Code](https://github.com/babatundeawo/notes-app) |
+| 31 | **Image Gallery** | Private photo gallery stored only on your device. | [Live](https://babatundeawo.github.io/image-gallery/) · [Code](https://github.com/babatundeawo/image-gallery) |
+| 32 | **Music Player** | Installable player with shuffle, repeat and lock-screen controls. | [Live](https://babatundeawo.github.io/music-player/) · [Code](https://github.com/babatundeawo/music-player) |
+| 33 | **Store Front** | Product search, filters, wishlist and cart that work offline. | [Code](https://github.com/babatundeawo/ecommerce-store) |
+| 34 | **Product Filter** | Filter by category and price range, search and sort. | [Live](https://babatundeawo.github.io/product-filter/) · [Code](https://github.com/babatundeawo/product-filter) |
+| 35 | **Movie Search** | Posters, ratings, cast and plot for any movie or series. | [Live](https://babatundeawo.github.io/movie-search-app/) · [Code](https://github.com/babatundeawo/movie-search-app) |
+| 36 | **Harmattan Weather** | Current weather and 5-day forecast, with a page colour that follows the sky. | [Live](https://babatundeawo.github.io/weather/) · [Code](https://github.com/babatundeawo/weather) |
+| 37 | **Weather App** | City search with live conditions and a 5-day forecast. | [Live](https://babatundeawo.github.io/weather-app/) · [Code](https://github.com/babatundeawo/weather-app) |
+| 38 | **Doable To-do** | Calm, private task list that works offline. | [Live](https://babatundeawo.github.io/todo-app/) · [Code](https://github.com/babatundeawo/todo-app) |
+| 39 | **Task Manager** | Plain HTML, CSS and JavaScript to-do list with editing. | [Code](https://github.com/babatundeawo/todo-list) |
+| 40 | **Number Guessing Game** | Each guess squeezes the range until you find the number. | [Live](https://babatundeawo.github.io/number-guessing-game/) · [Code](https://github.com/babatundeawo/number-guessing-game) |
+| 41 | **Memory Card Game** | Flip and match pairs, and beat your best score. | [Live](https://babatundeawo.github.io/memory-card-game/) · [Code](https://github.com/babatundeawo/memory-card-game) |
+| 42 | **Typing Speed Test** | Live words per minute and accuracy over four time limits. | [Live](https://babatundeawo.github.io/typing-speed-test/) · [Code](https://github.com/babatundeawo/typing-speed-test) |
+| 43 | **Quotes Generator** | Well-sourced quotes with copy and share. | [Code](https://github.com/babatundeawo/quotes-generator) |
+| 44 | **Digital Clock** | Seven-segment clock for any time zone. | [Live](https://babatundeawo.github.io/digital-clock/) · [Code](https://github.com/babatundeawo/digital-clock) |
+| 45 | **Calculator** | Quick sums with a paper-tape history and keyboard support. | [Live](https://babatundeawo.github.io/simple-calculator/) · [Code](https://github.com/babatundeawo/simple-calculator) |
+| 46 | **Age Calculator** | Exact age in years, months and days, computed on your device. | [Live](https://babatundeawo.github.io/age-calculator/) · [Code](https://github.com/babatundeawo/age-calculator) |
+| 47 | **Form Validator** | Plain-language validation with a password strength meter. | [Live](https://babatundeawo.github.io/form-validator/) · [Code](https://github.com/babatundeawo/form-validator) |
 
 </details>
 
